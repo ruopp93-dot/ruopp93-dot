@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">ruopp93-dot — Full-Stack Developer &amp; AI Product Builder</title>
+<desc id="desc">Artificial Intelligence, FinTech, MedTech and Web Applications</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081120"/><stop offset="1" stop-color="#142943"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7999bf" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+<rect x="1" y="1" width="1198" height="338" rx="21" fill="none" stroke="#344760"/>
+<g fill="none" stroke="url(#accent)" stroke-width="2.5" opacity=".8">
+<path d="M978 59 1115 137 1115 231 978 304 842 231 842 137Z"/><path d="M978 59V196L842 231M978 196 1115 231M842 137l136 59 137-59"/>
+<path d="M978 106 1057 151 1057 213 978 257 899 213 899 151Z" opacity=".5"/>
+</g>
+<g fill="#38bdf8"><circle cx="978" cy="59" r="5"/><circle cx="978" cy="196" r="5"/><circle cx="842" cy="231" r="5"/><circle cx="1115" cy="231" r="5"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="58" y="43" width="42" height="4" rx="2" fill="#38bdf8"/>
+<text x="58" y="83" font-size="16" letter-spacing="3.5" fill="#8eb6d9" font-weight="600">DEVELOPER PORTFOLIO</text>
+<text x="55" y="162" font-size="68" letter-spacing="-2" font-weight="700" fill="#f3f7ff">ruopp93-dot</text>
+<text x="58" y="209" font-size="27" font-weight="600" fill="#7dd3fc">Full-Stack Developer &amp; AI Product Builder</text>
+<text x="58" y="247" font-size="19" fill="#a8bbd2">Artificial Intelligence  /  FinTech  /  MedTech  /  Web</text>
+<text x="58" y="294" font-size="14" letter-spacing="2" font-weight="600" fill="#87a6c8">FROM IDEAS TO DIGITAL PRODUCTS</text>
+</g>
+</svg>
